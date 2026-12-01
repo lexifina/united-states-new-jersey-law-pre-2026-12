@@ -1,3 +1,5 @@
+> **Moved:** this history continues, merged with its regulations, session-laws and constitution companions, at [lexifina/united-states-new-jersey-law](https://github.com/lexifina/united-states-new-jersey-law). This copy is archived and kept for existing forks.
+
 # Git for the New Jersey Statutes
 
 <picture>
